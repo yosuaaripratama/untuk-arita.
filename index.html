@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Arita ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffd6e8,#ffeef7);
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:700px;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+text-align:center;
+position:relative;
+z-index:2;
+animation:fade 1.5s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+color:#ff4f8b;
+margin-bottom:20px;
+font-size:35px;
+}
+
+.cat{
+font-size:90px;
+animation:jump 2s infinite;
+}
+
+@keyframes jump{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-15px);
+}
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+margin-top:15px;
+color:#444;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:50px;
+background:#ff4f8b;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ff2e72;
+}
+
+#surprise{
+display:none;
+margin-top:30px;
+font-size:22px;
+color:#ff2e72;
+font-weight:bold;
+animation:fade 1s;
+}
+
+.heart{
+position:absolute;
+color:#ff5c8d;
+font-size:24px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-10vh);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="cat">🐱</div>
+
+<h1>Untuk Arita Victoria Manalu ❤️</h1>
+
+<p id="typing"></p>
+
+<button onclick="showLove()">💖 Klik di sini 💖</button>
+
+<div id="surprise">
+🥺 Makasih udah mau baca sampai sini.<br><br>
+
+Aku benar-benar minta maaf ya, Ataaa.<br><br>
+
+Aku tahu mungkin aku sudah membuat kamu kecewa.<br>
+Aku nggak bermaksud menyakiti perasaanmu.<br><br>
+
+Kalau waktu bisa diputar,<br>
+aku pasti akan memperbaiki semuanya.<br><br>
+
+Plisss maapinn akuu yaaa. ❤️<br><br>
+
+Dengan tulus,<br><br>
+
+<b>Ariii 💖</b>
+
+</div>
+
+</div>
+
+<script>
+
+const text =
+"Hai Ataaa 🌸\n\nAku punya sesuatu yang ingin aku sampaikan...\n\nAku benar-benar minta maaf ya. 🥺";
+
+let i=0;
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,55);
+
+}
+
+}
+
+typing();
+
+function showLove(){
+
+document.getElementById("surprise").style.display="block";
+
+for(let i=0;i<80;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="💖";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*3+2)+"s";
+
+heart.style.fontSize=(Math.random()*20+20)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
